@@ -1,0 +1,1 @@
+![alt](https://raw.githubusercontent.com/globalbiodata/gbc-publication-analysis/main/docs/assets/gbc-logo.png)
