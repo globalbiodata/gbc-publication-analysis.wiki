@@ -1,3 +1,5 @@
+![GBC logo](https://raw.githubusercontent.com/globalbiodata/gbc-publication-analysis/main/docs/assets/gbc-logo.png)
+
 # GBC Mentions Analysis Documentation
 
 The **full project documentation** is hosted here:
