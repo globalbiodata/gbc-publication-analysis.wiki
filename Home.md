@@ -11,7 +11,3 @@ These pages include:
 - API reference generated from code docstrings  
 
 This wiki is intentionally minimal to direct users to the main documentation site.
-
----
-
-![GBC Logo](https://raw.githubusercontent.com/globalbiodata/gbc-publication-analysis/main/docs/assets/gbc-logo.png)
